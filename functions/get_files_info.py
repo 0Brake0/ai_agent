@@ -19,4 +19,3 @@ def get_files_info(working_directory, directory="."):
         return "\n".join(file_list)
     except Exception as e:
         return f"Error: {e}"
-    #os.path.isfile(): file_size=os.path.getsize(), is_dir=is_dir()
